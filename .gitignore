@@ -1,0 +1,77 @@
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment and secrets
+.env
+.env.*
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# MyPy
+.mypy_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Build/dist
+build/
+dist/
+*.egg-info/
+
+# Model artifacts and large binaries
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.bin
+models/
+weights/
+hf_models/
+
+# Hugging Face / cache (local)
+.cache/huggingface/
+transformers_cache/
+
+# Uploaded content, generated data, and indexes
+uploads/
+uploads/faiss/
+generated_quizzes/
+offload/
+
+# FAISS and index files
+index.faiss
+*.index
+*.faiss
+
+# Misc
+*.egg
+*.egg-info
+
+# Optional: OS-specific
+*.log
+
+# End of file

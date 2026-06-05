@@ -1,0 +1,17 @@
+pymupdf
+spacy
+sentence-transformers
+faiss-cpu
+langchain
+langchain-community
+transformers
+torch
+pymongo
+fastapi
+uvicorn
+pydantic
+streamlit
+requests
+python-multipart
+accelerate
+llama-cpp-python
